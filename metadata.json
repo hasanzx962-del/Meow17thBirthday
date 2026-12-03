@@ -1,0 +1,6 @@
+{
+  "name": "Ayesha's Magical 17th Birthday Adventure",
+  "description": "An interactive, Meow-guided 17th birthday adventure created by Tanjim for Tanjema Akhter Ayesha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
